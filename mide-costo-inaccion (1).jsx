@@ -543,7 +543,7 @@ export default function CostoInaccion() {
             MIDE™ instala en tu empresa la capacidad de decidir dónde innovar, con qué urgencia y con qué presupuesto.
             En 12 semanas, sin crear estructura interna.
           </p>
-          <button style={styles.ctaBtn} onClick={() => window.open && window.open("https://robmond.github.io/Mide/index.html.html", "_blank")}>
+          <button style={styles.ctaBtn} onClick={() => window.open && window.open("https://robmond.github.io/calculadoradeinacci-n/", "_blank")}>
             Agenda una sesión exploratoria →
           </button>
           <button style={styles.restartBtn} onClick={restart}>
